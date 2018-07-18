@@ -10,6 +10,9 @@ The app was designed for visualizing data exported from Vernier DAQ (Data Acquis
 <br>
 The app is written in Python version 2.7 and Matplotlib is used for graphing. Development was done on virtual machine running Ubuntu 16.4
 <br>
-<a href="https://matplotlib.org/" target=_blank>Matplotlib website</a>
+<ul>
+<li><a href="https://matplotlib.org/" target="_blank">Matplotlib website</a></li>
+<li><a href="https://github.com/matplotlib/matplotlib" target="_blank">Matplotlib GitHub page</a></li>
+</ul>
 </p>
 
